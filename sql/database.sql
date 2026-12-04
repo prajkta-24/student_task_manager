@@ -107,8 +107,8 @@ INSERT INTO users
 )
 VALUES
 (
-    'Prajkta',
-    'prajkta@24',
-    'Prajkta Shelake'
+    'Pratima',
+    'pratima@24',
+    'Pratima patil'
 );
 show tables;
